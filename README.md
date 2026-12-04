@@ -70,6 +70,12 @@ This plugin searches the web with [Parallel](https://parallel.ai) through its an
 
 There are two plugins, bitly_setapp and isgd_setapp that will take an app name that's avaialable on Setapp and turn it into an affiliate link so you can make some money on recommendations. Links are shortened with either bit.ly or is.gd, depending on the plugin. Bit.ly shortening requires an access token.
 
+### SpecStream
+
+This plugin searches the live web with [SpecStream](https://specstream.ai) and returns the first usable result as a link, with the page title as the link title. Adds the search `!ss`.
+
+Requires a SpecStream API key, set as `specstream_api_key` in `~/.searchlink` or as the `SPECSTREAM_API_KEY` environment variable.
+
 ### StretchLink and Amazon URL tidying
 
 The stretchlink and shorten_amazon plugins will use [StretchLink.cc](https://stretchlink.cc) to expand shortened URLs and tidy up Amazon URLs.
