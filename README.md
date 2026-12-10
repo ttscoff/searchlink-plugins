@@ -66,6 +66,12 @@ This plugin is a text filter that will turn `!mix A string of text` into `A STRI
 
 This plugin searches the web with [Parallel](https://parallel.ai) through its anonymous Search MCP endpoint, returning the first usable result as a link. No API key is required. Adds the search `!parallel`.
 
+### SearchApi
+
+This plugin searches Google through [SearchApi](https://www.searchapi.io) and returns the first usable organic result as a link, with the page title as the link title. Google wraps many organic links in a `google.com/goto` redirect, so the plugin follows those a single hop to get the real URL and skips any it can't resolve. Adds the search `!sapi`.
+
+Requires a SearchApi API key, set as `searchapi_api_key` in your SearchLink config (`~/.config/searchlink/config.yaml`, or `~/.searchlink` on older setups) or as the `SEARCHAPI_API_KEY` environment variable.
+
 ### Setapp affiliate linking
 
 There are two plugins, bitly_setapp and isgd_setapp that will take an app name that's avaialable on Setapp and turn it into an affiliate link so you can make some money on recommendations. Links are shortened with either bit.ly or is.gd, depending on the plugin. Bit.ly shortening requires an access token.
